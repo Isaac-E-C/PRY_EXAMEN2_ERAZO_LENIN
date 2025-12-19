@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Tareas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+
+
+
+<div class="container mt-5">
+
+
+    <div class="card">
+        <div class="card-header">
+            <h1 class="text-center" >Lista de Tareas</h1>
+        </div>
+
+        <div class="card-body">
+
+
+            <table class="table text-center">
+                <thead>
+                    <tr>
+                        <th>Tarea</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody id="txtTabla">
+
+                </tbody>
+            </table>
+
+
+            <div>
+                <button id="btn_contar">
+                    Contar tareas pendientes
+                </button>
+            </div>
+
+
+            <div class="text-center">
+                <p id="txtResultado"></p>
+            </div>
+
+
+        </div>
+    </div>
+
+</div>
+
+<script src="/node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+<script src="/public/js/script.js"></script>
+</body>
+</html>
